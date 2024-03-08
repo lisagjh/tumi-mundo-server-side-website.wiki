@@ -34,6 +34,9 @@ Ik heb de nav in een partial gezet.
 
 door de if loopjes krijgt de pagina waar je op dat moment bent de class active. 
 
+
+### progress
+
 ![Scherm­afbeelding 2024-03-06 om 17 01 26](https://github.com/lisagjh/tumi-mundo-server-side-website/assets/131701505/c346da18-8c80-48c2-b9fd-a26819e72cb7)
 
 
