@@ -40,5 +40,72 @@ door de if loopjes krijgt de pagina waar je op dat moment bent de class active.
 ![Scherm­afbeelding 2024-03-06 om 17 01 26](https://github.com/lisagjh/tumi-mundo-server-side-website/assets/131701505/c346da18-8c80-48c2-b9fd-a26819e72cb7)
 
 
+## 7 maart
 
+hele dag gecodeerd, van alles geprobeerd. ging best soepel tot ie ineens zei /playlists not defined (was zeker wel defined). Met hulp van Anne het weer aan de praat gekregen.
+
+## 8 maart - code/design review!
+
+Met Suus en medestudenten van het TM team een code/design review gedaan. Feedback enzo te vinden bij [testen](https://github.com/lisagjh/tumi-mundo-server-side-website/wiki/5.-Testen-%F0%9F%A7%AA#0803---codedesign-review)
+
+
+## 11 maart
+
+home page beter responsive gemaakt, is nu zo goed als af. Begonnen met de pages van stories en playlists
+
+```css
+@media (min-width: 530px) {
+  main {
+    display: grid;
+    justify-content: center;
+  }
+
+  .playlist-wrapper,
+  .story-wrapper {
+    width: 100%;
+    max-width: 40rem;
+    --space-big: 2.2rem;
+    padding: 0 var(--space-big);
+  }
+
+  .playlist-container {
+    width: 100%;
+  }
+
+  .story-container {
+    display: grid;
+    place-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1rem;
+  }
+
+  .story {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    max-width: 21rem;
+    height: 28rem;
+  }
+
+  .story .story-extras {
+    display: flex;
+    flex-direction: row;
+    align-self: flex-end;
+    justify-self: center;
+  }
+}
+
+@media (min-width: 630px) {
+  header {
+    --space-big: 3rem;
+    nav {
+      padding-left: var(--space-big);
+    }
+
+    .top-content {
+      padding-right: var(--space-big);
+    }
+  }
+}
+```
 
