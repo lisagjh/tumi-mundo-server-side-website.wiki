@@ -27,17 +27,12 @@
   * aanbevolen stories ?
 
 
+
 ## Mijn Feedback 
 
 * Op mobiel hamburger menu ipv navigatie in header
 * Positie zoekbalk op lessons pagina aanpassen
 * Zoekbalk met een icoontje uitklapbaar maken
-* 
-
-
-
-
-
 
 
 --> issues sprint 9 aanmaken en in projectboard zetten!!!!
