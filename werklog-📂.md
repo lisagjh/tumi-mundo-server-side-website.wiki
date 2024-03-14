@@ -109,11 +109,13 @@ home page beter responsive gemaakt, is nu zo goed als af. Begonnen met de pages 
 }
 ```
 
-## 12 / 13 maart - verder met responsive
+## 12 - verder met responsive
 
 Ik heb nog een paar kleine dingetjes aangepast om het beter eruit te laten zien op verschillende schermen.
 
 Ook ben ik begonnen met het maken van een detail pagina van de stories. 
+
+## 13 maart - /stories/:slug
 
 ```js
 app.get("/stories/:slug", function (request, response) {
