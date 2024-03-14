@@ -129,3 +129,5 @@ app.get("/stories/:slug", function (request, response) {
 ```
 
 Ik wil niet de id in de url hebben staan, maar de slug. dit bleek nog een heel probleem te zijn. maar, met dit stukje code zou ik het volgende sprint werkend moeten hebben. Voor nu laat ik het hierbij, en neem ik dit mee voor volgende sprint.
+
+Hier heb ik hulp bij gehad van Justus en Joost.
