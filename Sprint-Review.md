@@ -1,4 +1,4 @@
-## Feedback en andere punten
+## Feedback, besproken punten, ideeen, 
 
 * playlist page: sleep mode, shuffle, speeltijd?, hoeveel stories, welke talen, welke sprekers?, 
   * <%= item.stories.length %> ----> jelte
@@ -16,13 +16,19 @@
 * story settings: filteren op spreker
 * home page: die muis, vanuit daar naar lessons 
   * svg animaties ?
-* tags: waar gaat het verhaal over
-
-
+* tags: waar gaat het verhaal over, verschilt per taal: bijvoorbeeld klanken
+* responsive: 
 * menu aanpassen -> zie figma
 * zoekbalk aanpassen -> smart, "ino" -> laat meteen dino zien bijvoorbeeld
+* recente playlist vooraan?
 
 
+## Mijn Feedback 
+
+* Op mobiel hamburger menu ipv navigatie in header
+* Positie zoekbalk op lessons pagina aanpassen
+* Zoekbalk met een icoontje uitklapbaar maken
+* 
 
 
 
