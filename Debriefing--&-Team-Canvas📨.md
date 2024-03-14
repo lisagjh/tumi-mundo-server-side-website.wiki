@@ -1,4 +1,10 @@
-# TuMi Mundo 
+# Team Canvas
+
+<img width="1042" alt="Scherm­afbeelding 2024-03-14 om 19 38 22" src="https://github.com/lisagjh/tumi-mundo-server-side-website/assets/131701505/1ede5ee0-9728-4459-b4ec-45292a9bffca">
+
+
+# Briefing 
+
 
 [het google doc waar we met zn allen in hebben gewerkt
 ](https://docs.google.com/document/d/1kPqwzdUCnDaqtGKmX5LsXkloFjhpzYPqu5Hwubnlc3I/edit)
