@@ -21,6 +21,8 @@
 * menu aanpassen -> zie figma
 * zoekbalk aanpassen -> smart, "ino" -> laat meteen dino zien bijvoorbeeld
 * recente playlist vooraan?
+* wat gebeurt er als je op make a playlist klikt?
+* volgende sprint: posten van data --> playlists maken, dingen toevoegen enz
 
 
 ## Mijn Feedback 
