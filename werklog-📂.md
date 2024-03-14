@@ -109,3 +109,21 @@ home page beter responsive gemaakt, is nu zo goed als af. Begonnen met de pages 
 }
 ```
 
+## 12 / 13 maart - verder met responsive
+
+Ik heb nog een paar kleine dingetjes aangepast om het beter eruit te laten zien op verschillende schermen.
+
+Ook ben ik begonnen met het maken van een detail pagina van de stories. 
+
+```js
+app.get("/stories/:slug", function (request, response) {
+
+  fetchJson(`${apiUrl}/tm_story?filter[slug][_eq]=${request.params.slug}`).then((data) => {
+    console.log(data)
+    // response.render("story", {
+    // })
+  })
+})
+```
+
+Ik wil niet de id in de url hebben staan, maar de slug. dit bleek nog een heel probleem te zijn. maar, met dit stukje code zou ik het volgende sprint werkend moeten hebben. Voor nu laat ik het hierbij, en neem ik dit mee voor volgende sprint.
