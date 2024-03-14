@@ -16,7 +16,7 @@
 * story settings: filteren op spreker
 * home page: die muis, vanuit daar naar lessons 
   * svg animaties ?
-
+* tags: waar gaat het verhaal over
 
 
 * menu aanpassen -> zie figma
