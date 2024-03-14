@@ -1,4 +1,9 @@
-## TuMi Mundo contactgegevens
+# TuMi Mundo 
+
+[het google doc waar we met zn allen in hebben gewerkt
+](https://docs.google.com/document/d/1kPqwzdUCnDaqtGKmX5LsXkloFjhpzYPqu5Hwubnlc3I/edit)
+
+## Contactgegevens
 
 Contactpersonen: Roy & Jaap 
 
