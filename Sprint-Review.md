@@ -1,3 +1,10 @@
+## Mijn Feedback 
+
+* Op mobiel hamburger menu ipv navigatie in header
+* Positie zoekbalk op lessons pagina aanpassen
+* Zoekbalk met een icoontje uitklapbaar maken
+
+
 ## Feedback, besproken punten, ideeen, 
 
 * playlist page: sleep mode, shuffle, speeltijd?, hoeveel stories, welke talen, welke sprekers?, 
@@ -26,13 +33,6 @@
   * foto zelf toevoegen of preset uit de app 
   * aanbevolen stories ?
 
-
-
-## Mijn Feedback 
-
-* Op mobiel hamburger menu ipv navigatie in header
-* Positie zoekbalk op lessons pagina aanpassen
-* Zoekbalk met een icoontje uitklapbaar maken
 
 
 --> issues sprint 9 aanmaken en in projectboard zetten!!!!
