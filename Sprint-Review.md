@@ -23,6 +23,8 @@
 * recente playlist vooraan?
 * wat gebeurt er als je op make a playlist klikt?
 * volgende sprint: posten van data --> playlists maken, dingen toevoegen enz
+  * foto zelf toevoegen of preset uit de app 
+  * aanbevolen stories ?
 
 
 ## Mijn Feedback 
