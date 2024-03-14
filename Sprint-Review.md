@@ -5,6 +5,8 @@
 * Zoekbalk met een icoontje uitklapbaar maken
 
 
+
+
 ## Feedback, besproken punten, ideeen, 
 
 * playlist page: sleep mode, shuffle, speeltijd?, hoeveel stories, welke talen, welke sprekers?, 
@@ -24,7 +26,8 @@
 * home page: die muis, vanuit daar naar lessons 
   * svg animaties ?
 * tags: waar gaat het verhaal over, verschilt per taal: bijvoorbeeld klanken
-* responsive: 
+  * andere soorten filters 
+* responsive
 * menu aanpassen -> zie figma
 * zoekbalk aanpassen -> smart, "ino" -> laat meteen dino zien bijvoorbeeld
 * recente playlist vooraan?
