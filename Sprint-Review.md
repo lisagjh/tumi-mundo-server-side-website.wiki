@@ -14,7 +14,13 @@
   * audio: nieuwe taal, vertaling: native 
 * playlist aanbevelingen op basis van test uitslag: kind reageert minder op bepaalde klanken, dus playlists met die klanken aanbieden
 * story settings: filteren op spreker
-* 
+* home page: die muis, vanuit daar naar lessons 
+  * svg animaties ?
+
+
+
+* menu aanpassen -> zie figma
+* zoekbalk aanpassen -> smart, "ino" -> laat meteen dino zien bijvoorbeeld
 
 
 
@@ -22,4 +28,6 @@
 
 
 
---> issues sprint 9 aanmaken en in projectboard zetten!!!!1
+
+
+--> issues sprint 9 aanmaken en in projectboard zetten!!!!
