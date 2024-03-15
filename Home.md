@@ -1,6 +1,4 @@
-## DLC
-
-## TuMi Mundo
+# TuMi Mundo
 
 De [FDND Agency omgeving ](https://github.com/fdnd-agency/tumi-mundo?tab=readme-ov-file) van de opdrachtgever
 
